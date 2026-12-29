@@ -1,13 +1,23 @@
-## Minecraft plugin developer
+# safer
 
-I write custom plugins and handle server updates. I also set up Discord communities, from channel layouts to roles and permissions.
+## 🇷🇺 Русский
 
-### Minecraft resource packs
+Разрабатываю плагины для Minecraft и занимаюсь технической частью серверов. Также настраиваю Discord-серверы: структуру каналов, роли, права доступа и модерацию.
 
-[Seasonal packs](https://github.com/zagajnovsamir26-dev/publucktexturpack) · [Winter pack for Paper 1.21.11](https://github.com/zagajnovsamir26-dev/publucktexturpackkartofel)
+### Проекты
 
-### [Kadro](https://github.com/zagajnovsamir26-dev/Kadro) · Windows screen recorder
+- [Набор ресурс-паков](https://github.com/zagajnovsamir26-dev/publucktexturpack) — сезонные паки EverShield.
+- [KartofelCraft Winter](https://github.com/zagajnovsamir26-dev/publucktexturpackkartofel) — зимний ресурс-пак для Paper 1.21.11.
+- [Kadro](https://github.com/zagajnovsamir26-dev/Kadro) — Windows-программа для записи экрана и системного звука. Запуск и остановка записи назначены на F9.
 
-Press <kbd>F9</kbd> to start or stop recording. Kadro captures the desktop and system audio using FFmpeg, with hardware encoding on supported AMD GPUs.
+## 🇬🇧 English
+
+I develop Minecraft plugins and handle the technical side of game servers. I also set up Discord communities, including channel structure, roles, permissions, and moderation.
+
+### Projects
+
+- [Resource pack collection](https://github.com/zagajnovsamir26-dev/publucktexturpack) — seasonal EverShield packs.
+- [KartofelCraft Winter](https://github.com/zagajnovsamir26-dev/publucktexturpackkartofel) — a winter resource pack for Paper 1.21.11.
+- [Kadro](https://github.com/zagajnovsamir26-dev/Kadro) — a Windows screen and system-audio recorder. Press F9 to start or stop recording.
 
 [Source code](https://github.com/zagajnovsamir26-dev/Kadro) · [Releases](https://github.com/zagajnovsamir26-dev/Kadro/releases)
